@@ -126,5 +126,9 @@ session. If you modify/replace/add grid files after using them or need to free m
     >>> from stsynphot import catalog
     >>> catalog.reset_cache()
 
-Spectra returned by :func:`~stsynphot.catalog.grid_to_spec` are copies, so
-changing one does not change the cache.
+Spectra returned by :func:`~stsynphot.catalog.grid_to_spec` are copies
+only if the requested parameters fall exactly on grid points
+(no interpolation is done). Cached interpolated spectra are returned
+as-is; i.e., modifying them will change the cached copies.
+When in doubt, if you plan to modify the returned spectrum,
+make a copy first.
