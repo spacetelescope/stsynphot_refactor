@@ -128,5 +128,9 @@ session. If you modify/replace/add grid files after using them or need to free m
 
 A spectrum returned by :func:`~stsynphot.catalog.grid_to_spec` is a copy
 of cached file if the requested parameters fall exactly on grid points
-(no interpolation is done). An interpolated spectrum is derived
-from cached spectra directly.
+(no interpolation is done). An interpolated spectrum is a compound model derived
+from cached spectra directly; therefore, if you modify the individual compound
+model components (e.g., ``sp.model[i].lookup_table``), you would be modifying
+the cache, which would affect future interpolation using that component.
+When in doubt, if you plan to modify the output spectrum, you should make
+a copy first.
