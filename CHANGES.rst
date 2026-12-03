@@ -1,6 +1,9 @@
 1.8.0 (unreleased)
 ==================
 
+- ``grid_to_spec()`` performance is further improved at the cost
+  of user having to make their own copies of output under
+  certain conditions. [#253]
 - Internal catalog cache was re-organized, resulting in
   ``get_catalog_index()`` returning differently formatted
   output now. There was no deprecation period because
