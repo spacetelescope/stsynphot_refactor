@@ -1,4 +1,4 @@
-1.8.0 (unreleased)
+1.8.0 (2026-12-10)
 ==================
 
 - ``grid_to_spec()`` performance is further improved at the cost
