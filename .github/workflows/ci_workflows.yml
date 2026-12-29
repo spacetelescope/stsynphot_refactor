@@ -58,10 +58,11 @@ jobs:
             python: 3.x
             toxenv: bandit
 
-          - name: Link check
-            os: ubuntu-latest
-            python: 3.x
-            toxenv: linkcheck
+          # Disabled due to too many checks blocked by servers, rendering it almost useless.
+          #- name: Link check
+          #  os: ubuntu-latest
+          #  python: 3.x
+          #  toxenv: linkcheck
 
           - name: Test without optional deps
             os: ubuntu-latest
